@@ -1,1 +1,1 @@
-# Gold-Multi-Scalper-V2
+# Gold-Multi-Scalper-V
